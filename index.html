@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHAPER WINDOOR | 高端定制系统门窗全案</title>
+    <!-- 引入 Tailwind CSS 渲染器 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        html { scroll-behavior: smooth; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        /* 自定义过渡动画 */
+        .tech-tab.active { border-color: #1c1917; color: #1c1917; background-color: #f5f5f4; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-900 overflow-x-hidden antialiased">
+
+    <!-- 1. 顶部全局极简导航栏 -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-xl font-bold tracking-widest text-stone-900">
+                CHAPER <span class="font-light text-stone-500">WINDOOR</span>
+            </div>
+            <div class="hidden md:flex items-center space-x-10 text-sm tracking-wide font-medium text-stone-600">
+                <a href="#hero" class="hover:text-black transition">灵感空间</a>
+                <a href="#detail" class="hover:text-black transition">旗舰单品</a>
+                <a href="#structure" class="hover:text-black transition">硬核腔体</a>
+                <a href="#calculator" class="hover:text-black transition">智能选型</a>
+                <a href="#contact" class="hover:text-black transition">私宅定制</a>
+            </div>
+            <a href="#contact" class="bg-stone-900 text-white text-xs px-5 py-3 tracking-wider uppercase font-semibold hover:bg-stone-800 transition">
+                预约量尺
+            </a>
+        </div>
+    </nav>
+
+    <!-- 2. Hero 奢华大图首屏区 -->
+    <section id="hero" class="relative h-screen flex items-center bg-stone-950 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80" 
+             alt="Chaper Premium Space" class="absolute inset-0 w-full h-full object-cover opacity-60">
+        <div class="absolute inset-0 bg-gradient-to-r from-stone-950/90 via-stone-950/40 to-transparent"></div>
+        <div class="relative max-w-7xl mx-auto px-6 z-10 w-full pt-12">
+            <span class="text-stone-400 text-xs font-mono uppercase tracking-widest mb-3 block">Chaper Next-Gen Systems</span>
+            <h1 class="text-4xl md:text-6xl font-light tracking-tight text-white max-w-2xl leading-tight">
+                让视界无界，<br><span class="font-semibold">让建筑在大自然中呼吸。</span>
+            </h1>
+            <p class="text-stone-300 text-sm md:text-base mt-6 max-w-md font-light leading-relaxed">
+                兼顾 2.2cm 极致纤细的意式极简视野，与抵御 17 级飓风的德系刚性结构。专为高端私宅、高空大平层及海景别墅全案定制。
+            </p>
+            <div class="mt-10 flex flex-wrap gap-4">
+                <a href="#detail" class="bg-white text-stone-950 text-xs px-8 py-4 font-semibold tracking-wider hover:bg-stone-100 transition shadow-lg">
+                    探索旗舰单品
+                </a>
+                <a href="#calculator" class="border border-white/40 text-white text-xs px-8 py-4 font-semibold tracking-wider hover:bg-white/10 transition">
+                    气候智能选型
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. 产品核心细节与配置面板 -->
+    <section id="detail" class="py-24 max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <!-- 左侧：产品微距大图（展示高分辨率细节） -->
+        <div class="relative bg-stone-200 aspect-[4/3] shadow-md group overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80" 
+                 alt="Chaper 85 Window Detail" class="w-full h-full object-cover transition duration-700 group-hover:scale-102">
+            <div class="absolute bottom-4 left-4 bg-stone-950/80 backdrop-blur-sm text-white text-[10px] tracking-widest font-mono py-1 px-3">
+                IMAGE // CHAPER 85 PRO
+            </div>
+        </div>
+        <!-- 右侧：硬核配置参数 -->
+        <div>
+            <span class="text-xs font-mono uppercase tracking-widest text-stone-500">FLAGSHIP PRODUCT</span>
+            <h2 class="text-3xl font-light text-stone-900 mt-1 tracking-tight">Chaper 85 极简全景系统窗</h2>
+            <p class="text-stone-500 text-sm mt-4 leading-relaxed font-light">
+                型材采用航空级 6063-T6 钛镁铝合金，主壁厚高达 2.0mm（远超 1.8mm 新国标标准），为大面积通透落地玻璃提供极强的中心抗风压支撑。
+            </p>
+            
+            <div class="mt-8 grid grid-cols-2 gap-y-4 gap-x-8 border-t border-b border-stone-200 py-6 text-xs font-mono text-stone-600">
+                <div class="flex justify-between border-b border-stone-100 pb-2"><span>主壁厚度:</span><span class="text-stone-950 font-bold">2.0 mm</span></div>
+                <div class="flex justify-between border-b border-stone-100 pb-2"><span>隔音性能:</span><span class="text-stone-950 font-bold">45 dB</span></div>
+                <div class="flex justify-between border-b border-stone-100 pb-2"><span>五金寿命:</span><span class="text-stone-950 font-bold">10万次开合</span></div>
+                <div class="flex justify-between border-b border-stone-100 pb-2"><span>传热系数:</span><span class="text-stone-950 font-bold">U值 ≤ 1.2</span></div>
+            </div>
+
+            <div class="mt-6 p-4 bg-stone-100 border-l-2 border-stone-900 text-xs font-light text-stone-600">
+                <span class="font-bold text-stone-900">标配德系心脏：</span>搭载德国索宾格 (Sobinco) 隐藏式内开内倒五金系统，配备防撬锁点，极简外观下隐藏极致安全。
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. 断桥铝结构细节板块（含前段JS交互解析） -->
+    <section id="structure" class="py-24 bg-stone-100 border-t border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-12">
+                <span class="text-xs font-mono text-stone-500 uppercase">Interactive Section / 腔体解构</span>
+                <h2 class="text-2xl md:text-3xl font-light mt-1">剖面工艺：把极端天气挡在室外</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- 左侧 5 列：可点击的工艺标签 -->
+                <div class="lg:col-span-5 space-y-4 order-2 lg:order-1">
+                    <button onclick="changeTech('pa')" id="tab-pa" class="tech-tab w-full text-left p-5 border border-stone-300 bg-white shadow-sm transition active block">
+                        <h3 class="font-semibold text-stone-900 text-sm">35mm 泰诺风超宽隔热条</h3>
+                        <p class="text-stone-500 text-xs mt-1 font-light leading-relaxed">采用进口玻纤增强聚酰胺尼龙（PA66-GF25），冷热腔体彻底切断，防止冬季或夏季室内能量快速流失。</p>
+                    </button>
+                    <button onclick="changeTech('epdm')" id="tab-epdm" class="tech-tab w-full text-left p-5 border border-stone-200 bg-white hover:border-stone-400 transition block">
+                        <h3 class="font-semibold text-stone-900 text-sm">三道海达 EPDM 连续折弯胶条</h3>
+                        <p class="text-stone-500 text-xs mt-1 font-light leading-relaxed">航空级三元乙丙密封橡胶，利用等压腔物理原理，即使面对台风天的强压，暴雨也绝无法渗入分毫。</p>
+                    </button>
+                    <button onclick="changeTech('drain')" id="tab-drain" class="tech-tab w-full text-left p-5 border border-stone-200 bg-white hover:border-stone-400 transition block">
+                        <h3 class="font-semibold text-stone-900 text-sm">阶梯式地漏隐藏下排水</h3>
+                        <p class="text-stone-500 text-xs mt-1 font-light leading-relaxed">抛弃传统突兀的塑料排水盖。排水孔隐蔽垂直朝下，顺应重力自然排出，无惧风向直吹、水流不倒灌。</p>
+                    </button>
+                </div>
+                <!-- 右侧 7 列：动态变化的渲染图展示 -->
+                <div class="lg:col-span-7 bg-white p-4 border border-stone-200 shadow-sm order-1 lg:order-2">
+                    <div class="relative aspect-[16/10] bg-stone-950 overflow-hidden">
+                        <img id="tech-img" src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1000&q=80" 
+                             alt="Structure Preview" class="w-full h-full object-cover opacity-80">
+                        <div class="absolute inset-0 bg-stone-950/20"></div>
+                        <!-- 图片上的动态浮层文本 -->
+                        <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md p-4 text-stone-900 border-l-4 border-stone-900 shadow-xl">
+                            <span class="text-[10px] font-mono tracking-widest text-stone-400 block" id="tech-tag">TECH FOCUS // 01</span>
+                            <p class="text-xs font-medium mt-1" id="tech-desc">正在浏览：35mm 泰诺风PA66超宽多腔体断桥铝隔热构造细节。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. 气候环境智能选型计算器交互区 -->
+    <section id="calculator" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="text-center max-w-xl mx-auto mb-16">
+            <span class="text-xs font-mono text-stone-500 uppercase tracking-widest">Interactive Calculator / 智选配置</span>
+            <h2 class="text-3xl font-light mt-2">私宅门窗环境适配计算器</h2>
+            <p class="text-stone-500 text-xs mt-3 font-light">选择您房子所处的地理与环境环境，一键计算最适配的型材和玻璃方案。</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 bg-white border border-stone-200 shadow-sm p-8 md:p-12">
+            <!-- 左侧：输入条件 -->
+            <div class="lg:col-span-5 space-y-6">
+                <div>
+                    <label class="block text-xs font-mono font-bold uppercase text-stone-700 tracking-wider mb-2">1. 您所处的区域气候</label>
+                    <select id="calc-climate" class="w-full bg-stone-50 border border-stone-200 text-sm px-4 py-3 focus:outline-none focus:border-stone-900">
+                        <option value="typhoon">华南/沿海地区 (多台风暴雨)</option>
+                        <option value="cold">北方/内陆地区 (酷寒风沙大)</option>
+                        <option value="noisy">繁华都市核心区 (高架主干道旁)</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-mono font-bold uppercase text-stone-700 tracking-wider mb-2">2. 房屋所处的楼层</label>
+                    <select id="calc-floor" class="w-full bg-stone-50 border border-stone-200 text-sm px-4 py-3 focus:outline-none focus:border-stone-900">
+                        <option value="low">低楼层 (1-6层，关注防蚊隔音)</option>
+                        <option value="high">高层/超高层 (7层以上，风压极大)</option>
+                    </select>
+                </div>
+                <button onclick="calculateSpec()" class="w-full bg-stone-900 text-white text-xs font-bold py-4 tracking-widest uppercase hover:bg-stone-800 transition">
+                    开始智能分析配置
+                </button>
+            </div>
+            <!-- 右侧：输出结果 -->
+            <div class="lg:col-span-7 bg-stone-50 p-8 border border-stone-200 flex flex-col justify-between">
+                <div>
+                    <span class="text-[10px] font-mono text-stone-400 block uppercase tracking-widest">RECOMMENDED SYSTEM // 智能生成</span>
+                    <h3 id="res-title" class="text-xl font-medium text-stone-900 mt-2">请选择左侧环境参数并点击计算</h3>
+                    <p id="res-desc" class="text-stone-500 text-xs font-light mt-3 leading-relaxed">我们的选型算法将根据气密性、水密性、抗风压及低频声波阻尼系数进行多维匹配。</p>
+                </div>
+                
+                <div class="mt-8 pt-6 border-t border-stone-200 grid grid-cols-2 gap-4 text-xs font-mono">
+                    <div>建议窗型系统: <span id="res-system" class="text-stone-900 font-bold block mt-1">-</span></div>
+                    <div>建议玻璃配置: <span id="res-glass" class="text-stone-900 font-bold block mt-1">-</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. 需求预约落地表单区 -->
+    <section id="contact" class="py-24 bg-stone-950 text-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <span class="text-stone-500 text-xs font-mono tracking-widest uppercase">CONCIERGE SERVICE</span>
+                <h2 class="text-3xl font-light mt-2">专属全案定制服务申请</h2>
+                <p class="text-stone-400 text-xs mt-2 font-light">一站式服务：免费上门勘测、出具重工级CAD图纸、德系标准施工与终身质保。</p>
+            </div>
+            
+            <!-- 表单前端模拟（支持点击提交提示） -->
+            <form onsubmit="handleSubmit(event)" class="grid grid-cols-1 md:grid-cols-2 gap-6 bg-stone-900 p-8 md:p-12 border border-stone-800">
+                <div>
+                    <label class="block text-xs font-mono text-stone-400 uppercase tracking-widest mb-2">尊称 / Name</label>
+                    <input required type="text" id="form-name" placeholder="例：张先生 / 业主" class="w-full bg-stone-950 border border-stone-800 text-sm px-4 py-3 text-white focus:outline-none focus:border-stone-500 transition">
+                </div>
+                <div>
+                    <label class="block text-xs font-mono text-stone-400 uppercase tracking-widest mb-2">手机号码 / Contact</label>
+                    <input required type="tel" id="form-phone" placeholder="输入11位电话号码" class="w-full bg-stone-950 border border-stone-800 text-sm px-4 py-3 text-white focus:outline-none focus:border-stone-500 transition">
+                </div>
+                <div class="md:col-span-2">
+                    <label class="block text-xs font-mono text-stone-400 uppercase tracking-widest mb-2">项目城市及概述 / Project Info</label>
+                    <textarea rows="3" placeholder="请简述您房子所在的城市、楼盘以及门窗定制量（如：全屋落地推拉门定制、飘窗改造等）..." class="w-full bg-stone-950 border border-stone-800 text-sm px-4 py-3 text-white focus:outline-none focus:border-stone-500 transition"></textarea>
+                </div>
+                <div class="md:col-span-2 mt-2">
+                    <button type="submit" class="w-full bg-white text-stone-950 text-xs font-bold py-4 uppercase tracking-widest hover:bg-stone-200 transition shadow-lg">
+                        确认提交预约申请
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- 7. 极简页脚 -->
+    <footer class="bg-stone-950 border-t border-stone-900 py-10 text-center text-stone-600 text-xs font-light">
+        <p class="tracking-wide">&copy; 2026 Chaper WinDoor Systems Co., Ltd. 极简门窗美学系统 版权所有.</p>
+        <p class="text-[10px] text-stone-700 font-mono mt-2">ARCHITECTURAL AESTHETICS & HARDCORE PERFORMANCE</p>
+    </footer>
+
+    <!-- 全局轻量交互 JavaScript 代码 -->
+    <script>
+        // 1. 结构科技板块交互
+        const techData = {
+            pa: {
+                tag: "TECH FOCUS // 01 - 隔热条",
+                desc: "正在浏览：35mm 泰诺风PA66超宽多腔体断桥铝隔热构造细节。彻底阻断冷桥。",
+                img: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1000&q=80"
+            },
+            epdm: {
+                tag: "TECH FOCUS // 02 - 密封胶条",
+                desc: "正在浏览：海达三元乙丙连续折弯胶条。航空级密封标准，利用等压腔防水，确保暴雨无法渗入。",
+                img: "https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&w=1000&q=80"
+            },
+            drain: {
+                tag: "TECH FOCUS // 03 - 排水系统",
+                desc: "正在浏览：隐藏式阶梯地漏级排水结构。无任何视觉外盖，顺应重力垂直向下高效率排水。",
+                img: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80"
+            }
+        };
+
+        function changeTech(key) {
+            // 切换图片和文本描述
+            document.getElementById('tech-img').src = techData[key].img;
+            document.getElementById('tech-tag').innerText = techData[key].tag;
+            document.getElementById('tech-desc').innerText = techData[key].desc;
+            
+            // 切换按钮高亮状态
+            document.querySelectorAll('.tech-tab').forEach(btn => btn.classList.remove('active'));
+            document.getElementById('tab-' + key).classList.add('active');
+        }
+
+        // 2. 气候智能选型计算器交互
+        function calculateSpec() {
+            const climate = document.getElementById('calc-climate').value;
+            const floor = document.getElementById('calc-floor').value;
+
+            let title = "", desc = "", system = "", glass = "";
+
+            if (climate === 'typhoon') {
+                title = "适配方案：抗台风抗暴雨抗风摆系统";
+                desc = "针对东南沿海环境优化。由于您处于台风或高强暴雨频发地带，系统重点加强了中梃的抗剪切刚度与阶梯式等压排水通道。如果是高楼层，则进一步配置 RC2 防撬锁点以对抗强风引起的风摆位移。";
+                system = floor === 'high' ? "Chaper 85 暴风级一体窗 (加厚加强版)" : "Chaper 85 标准暴风窗系统";
+                glass = "6超白 + 1.52PVB + 6 + 12Ar + 6 高性能夹胶双中空玻璃";
+            } else if (climate === 'cold') {
+                title = "适配方案：极地超保温三玻两腔系统";
+                desc = "针对北方严寒与沙尘环境优化。配置重心放在极低的传热系数上。超宽的断桥多腔体内部填充保温棉，配合高密封胶条阻绝风沙，牢牢锁住室内暖气，防止窗台冬日结霜结露。";
+                system = "Chaper 90 极地超保温系统窗";
+                glass = "5Low-E + 12Ar + 5 + 12Ar + 5 三玻两腔全充氩气低辐射玻璃";
+            } else if (climate === 'noisy') {
+                title = "适配方案：声波阻尼声学静音系统";
+                desc = "针对都市临街高架低频高噪音优化。普通中空玻璃无法过滤汽车行驶引发的低频声波，本系统通过非对称厚度的阻尼夹胶玻璃层叠消能，能将环境噪音由 80 分贝以上瞬间削减至 35 分贝的睡眠级静谧。";
+                system = "Chaper 75 深度声学静音窗系统";
+                glass = "8 + 1.14PVB + 6 + 14Ar + 6 异厚非对称深海级隔音玻璃";
+            }
+
+            // 更新到网页上
+            document.getElementById('res-title').innerText = title;
+            document.getElementById('res-desc').innerText = desc;
+            document.getElementById('res-system').innerText = system;
+            document.getElementById('res-glass').innerText = glass;
+        }
+
+        // 3. 预约申请模拟提交
+        function handleSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('form-name').value;
+            alert(`感谢您的垂询，${name}！您的私宅门窗定制申请已收到。我们的资深空间顾问将在24小时内与您电话沟通，确认上门量尺及初步CAD概念方案设计。`);
+        }
+    </script>
+</body>
+</html>
